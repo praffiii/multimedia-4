@@ -2,6 +2,7 @@ services:
   app:
     build:
       context: .
+    command: sh -c "npm run db:push && npm start"
     ports:
       - "8080:8080"
     environment:
